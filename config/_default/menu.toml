@@ -15,6 +15,13 @@
     [social.params]
         icon = "brand-github"
 
+[[social]]
+    identifier = "xiaohongshu"
+    name       = "小红书"
+    url        = " https://xhslink.com/o/yUXTvjWf5I"
+
+    [social.params]
+        icon = "link"
 # [[social]]
 #     identifier = "twitter"
 #     name       = "Twitter"
